@@ -1,0 +1,43 @@
+*{
+  margin: 0;
+  padding: 10px;
+  box-sizing: border-box;
+}
+html,body,#root{
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background:linear-gradient(
+    90deg,
+    #eeeded,
+    #fdfeff
+  );
+}
+.cards{
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: white;
+  width: 350px;
+ height: 530px;
+
+}
+.image{
+  width: 70%;
+  height: 50%;
+}
+.container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.btn{
+  border-radius: 10px;
+  background-color: black;
+  color: white;
+}
+.cards:hover{
+  /* transition: duration; */
+  transition: all is linear 1s;
+  transition-timing-function: 1sec;
+}
